@@ -1,2 +1,0 @@
-# tiak-tiak
-# tiak-tiak
